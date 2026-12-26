@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+*.sqlite*
+*.db
+build/
+secure_records
+secure_records_checked
+*.o
